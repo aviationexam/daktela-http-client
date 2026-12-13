@@ -134,7 +134,7 @@
     <PackageVersion Include="Microsoft.Extensions.Configuration.FileExtensions" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.FileProviders.Physical" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.FileSystemGlobbing" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.Extensions.Logging.Configuration" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Configuration" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.1" />
   </ItemGroup>
 
