@@ -4,17 +4,17 @@
     "net10.0": {
       "Aviationexam.GeneratedJsonConverters.Abstractions": {
         "type": "Direct",
-        "requested": "[0.8.0, )",
-        "resolved": "0.8.0",
-        "contentHash": "uKKie+v9VY7DfBLbjwr4llcZWf8fMynsKG22UBRBnTHH7zI/CZk7JVz9VpXzwYzGYb1GtoDOXRdMi3tG68+bZA=="
+        "requested": "[0.8.1, )",
+        "resolved": "0.8.1",
+        "contentHash": "qJWMOg5En+RIAnkZpaOk1j028p7Ht1b2du3NR2So7nu9AU0mOs/AxPqkN3/wMPisdBDV/1jfkkqf4axGqvYOlw=="
       },
       "Aviationexam.GeneratedJsonConverters.SourceGenerator": {
         "type": "Direct",
-        "requested": "[0.8.0, )",
-        "resolved": "0.8.0",
-        "contentHash": "Gh7omar3K5ccmhXiYN59rLAAtvgb0FRk96ieltbiTH4CixbrNP9x6H4EP3GhTceMTX4CLDqUS6+ZdXs3mte8Dg==",
+        "requested": "[0.8.1, )",
+        "resolved": "0.8.1",
+        "contentHash": "zQTKpAuMQhMWK5TGJg+nEK1VOEW3uguZpnGXy4UBQFrJ051h6D92SkU7sbvrN8gNwwpXcybdgDNSjCl44Rj9JQ==",
         "dependencies": {
-          "Aviationexam.GeneratedJsonConverters.Abstractions": "0.8.0"
+          "Aviationexam.GeneratedJsonConverters.Abstractions": "0.8.1"
         }
       },
       "Microsoft.NET.ILLink.Tasks": {
@@ -27,17 +27,17 @@
     "net11.0": {
       "Aviationexam.GeneratedJsonConverters.Abstractions": {
         "type": "Direct",
-        "requested": "[0.8.0, )",
-        "resolved": "0.8.0",
-        "contentHash": "uKKie+v9VY7DfBLbjwr4llcZWf8fMynsKG22UBRBnTHH7zI/CZk7JVz9VpXzwYzGYb1GtoDOXRdMi3tG68+bZA=="
+        "requested": "[0.8.1, )",
+        "resolved": "0.8.1",
+        "contentHash": "qJWMOg5En+RIAnkZpaOk1j028p7Ht1b2du3NR2So7nu9AU0mOs/AxPqkN3/wMPisdBDV/1jfkkqf4axGqvYOlw=="
       },
       "Aviationexam.GeneratedJsonConverters.SourceGenerator": {
         "type": "Direct",
-        "requested": "[0.8.0, )",
-        "resolved": "0.8.0",
-        "contentHash": "Gh7omar3K5ccmhXiYN59rLAAtvgb0FRk96ieltbiTH4CixbrNP9x6H4EP3GhTceMTX4CLDqUS6+ZdXs3mte8Dg==",
+        "requested": "[0.8.1, )",
+        "resolved": "0.8.1",
+        "contentHash": "zQTKpAuMQhMWK5TGJg+nEK1VOEW3uguZpnGXy4UBQFrJ051h6D92SkU7sbvrN8gNwwpXcybdgDNSjCl44Rj9JQ==",
         "dependencies": {
-          "Aviationexam.GeneratedJsonConverters.Abstractions": "0.8.0"
+          "Aviationexam.GeneratedJsonConverters.Abstractions": "0.8.1"
         }
       },
       "Microsoft.NET.ILLink.Tasks": {
@@ -50,17 +50,17 @@
     "net8.0": {
       "Aviationexam.GeneratedJsonConverters.Abstractions": {
         "type": "Direct",
-        "requested": "[0.8.0, )",
-        "resolved": "0.8.0",
-        "contentHash": "uKKie+v9VY7DfBLbjwr4llcZWf8fMynsKG22UBRBnTHH7zI/CZk7JVz9VpXzwYzGYb1GtoDOXRdMi3tG68+bZA=="
+        "requested": "[0.8.1, )",
+        "resolved": "0.8.1",
+        "contentHash": "qJWMOg5En+RIAnkZpaOk1j028p7Ht1b2du3NR2So7nu9AU0mOs/AxPqkN3/wMPisdBDV/1jfkkqf4axGqvYOlw=="
       },
       "Aviationexam.GeneratedJsonConverters.SourceGenerator": {
         "type": "Direct",
-        "requested": "[0.8.0, )",
-        "resolved": "0.8.0",
-        "contentHash": "Gh7omar3K5ccmhXiYN59rLAAtvgb0FRk96ieltbiTH4CixbrNP9x6H4EP3GhTceMTX4CLDqUS6+ZdXs3mte8Dg==",
+        "requested": "[0.8.1, )",
+        "resolved": "0.8.1",
+        "contentHash": "zQTKpAuMQhMWK5TGJg+nEK1VOEW3uguZpnGXy4UBQFrJ051h6D92SkU7sbvrN8gNwwpXcybdgDNSjCl44Rj9JQ==",
         "dependencies": {
-          "Aviationexam.GeneratedJsonConverters.Abstractions": "0.8.0"
+          "Aviationexam.GeneratedJsonConverters.Abstractions": "0.8.1"
         }
       },
       "Microsoft.NET.ILLink.Tasks": {
@@ -73,17 +73,17 @@
     "net9.0": {
       "Aviationexam.GeneratedJsonConverters.Abstractions": {
         "type": "Direct",
-        "requested": "[0.8.0, )",
-        "resolved": "0.8.0",
-        "contentHash": "uKKie+v9VY7DfBLbjwr4llcZWf8fMynsKG22UBRBnTHH7zI/CZk7JVz9VpXzwYzGYb1GtoDOXRdMi3tG68+bZA=="
+        "requested": "[0.8.1, )",
+        "resolved": "0.8.1",
+        "contentHash": "qJWMOg5En+RIAnkZpaOk1j028p7Ht1b2du3NR2So7nu9AU0mOs/AxPqkN3/wMPisdBDV/1jfkkqf4axGqvYOlw=="
       },
       "Aviationexam.GeneratedJsonConverters.SourceGenerator": {
         "type": "Direct",
-        "requested": "[0.8.0, )",
-        "resolved": "0.8.0",
-        "contentHash": "Gh7omar3K5ccmhXiYN59rLAAtvgb0FRk96ieltbiTH4CixbrNP9x6H4EP3GhTceMTX4CLDqUS6+ZdXs3mte8Dg==",
+        "requested": "[0.8.1, )",
+        "resolved": "0.8.1",
+        "contentHash": "zQTKpAuMQhMWK5TGJg+nEK1VOEW3uguZpnGXy4UBQFrJ051h6D92SkU7sbvrN8gNwwpXcybdgDNSjCl44Rj9JQ==",
         "dependencies": {
-          "Aviationexam.GeneratedJsonConverters.Abstractions": "0.8.0"
+          "Aviationexam.GeneratedJsonConverters.Abstractions": "0.8.1"
         }
       },
       "Microsoft.NET.ILLink.Tasks": {
