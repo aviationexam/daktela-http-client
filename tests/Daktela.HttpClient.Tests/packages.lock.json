@@ -1178,26 +1178,26 @@
       },
       "Microsoft.Extensions.Logging.Console": {
         "type": "Direct",
-        "requested": "[9.0.20, )",
-        "resolved": "9.0.20",
-        "contentHash": "3X1NachOJANJRZqNklWfIx4/sECV2PmKKPC53LRfN22K9IA+ijpvkEIqKs8TlH4haZ7LzH/xy0OvLpCJ4QTKWA==",
+        "requested": "[9.0.23, )",
+        "resolved": "9.0.23",
+        "contentHash": "pH4L6E9tgTXUbWh1eZE5FrdWHkVHCJi65XlC1hxxe4eThU25/6rxcCuQRFwUvVwR9bZ8v3VGq0SrQMpJOtqy4A==",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.20",
-          "Microsoft.Extensions.Logging": "9.0.20",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.20",
-          "Microsoft.Extensions.Logging.Configuration": "9.0.20",
-          "Microsoft.Extensions.Options": "9.0.20"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.23",
+          "Microsoft.Extensions.Logging": "9.0.23",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.23",
+          "Microsoft.Extensions.Logging.Configuration": "9.0.23",
+          "Microsoft.Extensions.Options": "9.0.23"
         }
       },
       "Microsoft.Extensions.Logging.Debug": {
         "type": "Direct",
-        "requested": "[9.0.20, )",
-        "resolved": "9.0.20",
-        "contentHash": "d7scUomt59Y3iqS3X4VNtkdRaZNb+tEv8mhVpMPUO1fUTQmdFz516Ifa7sB5aRbEzYr7KOEAQM2DN8A6T94i5w==",
+        "requested": "[9.0.23, )",
+        "resolved": "9.0.23",
+        "contentHash": "w/DCFjf1vQrD5OZh+TLa3BcNCKd7mzRhpOYoxJxO3efcFo+7oKuBEaPsj4bVRQFT0ExHJMYrr6EHKuNE1aOe6w==",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.20",
-          "Microsoft.Extensions.Logging": "9.0.20",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.20"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.23",
+          "Microsoft.Extensions.Logging": "9.0.23",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.23"
         }
       },
       "Microsoft.Testing.Extensions.CodeCoverage": {
@@ -1356,18 +1356,18 @@
       },
       "Microsoft.Extensions.Logging.Configuration": {
         "type": "CentralTransitive",
-        "requested": "[9.0.20, )",
-        "resolved": "9.0.20",
-        "contentHash": "hOvAovs75qeBYYOLVIRA8BjiClv/ia6Q6plKY1teP4FkY21h0ps8uVZDG2vPvGv1GlbHTb+1dwaHIDoI+jccNA==",
+        "requested": "[9.0.23, )",
+        "resolved": "9.0.23",
+        "contentHash": "RlqwuVfUgqIjU5vi0JtaboK0h4CniYjdHFxoXppnyABhTAYREZychugSWEes2XiYK/JNB+YzUpK6W2dSaHv2YQ==",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.20",
-          "Microsoft.Extensions.Configuration.Abstractions": "9.0.20",
-          "Microsoft.Extensions.Configuration.Binder": "9.0.20",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.20",
-          "Microsoft.Extensions.Logging": "9.0.20",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.20",
-          "Microsoft.Extensions.Options": "9.0.20",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.20"
+          "Microsoft.Extensions.Configuration": "9.0.23",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.23",
+          "Microsoft.Extensions.Configuration.Binder": "9.0.23",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.23",
+          "Microsoft.Extensions.Logging": "9.0.23",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.23",
+          "Microsoft.Extensions.Options": "9.0.23",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.23"
         }
       },
       "Microsoft.Extensions.Options": {
